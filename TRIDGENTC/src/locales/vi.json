@@ -1,0 +1,280 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Về chúng tôi",
+    "core": "Năng lực cốt lõi",
+    "ecosystem": "Hệ sinh thái",
+    "projects": "Sản phẩm Cà phê",
+    "partners": "Đối tác",
+    "sustainability": "Bền vững",
+    "group": "Tập đoàn",
+    "contact": "Liên hệ",
+    "becomePartner": "Trở thành Đối tác"
+  },
+  "hero": {
+    "subtitle": "Hệ sinh thái toàn cầu TridgeNTC",
+    "title": "Tái định hình Nông nghiệp <br /> <span class=\"text-transparent bg-clip-text bg-gradient-to-r from-gold to-gold-light\">Kết nối Thế giới</span>",
+    "desc": "Từ cao nguyên Việt Nam đến thị trường toàn cầu. Chúng tôi sử dụng công nghệ để định nghĩa lại tương lai của cà phê và nông nghiệp bền vững.",
+    "explore": "Khám phá Hệ sinh thái",
+    "stats": {
+      "countries": "Quốc gia",
+      "agents": "Đại lý thông minh",
+      "partners": "Đối tác mạng lưới"
+    }
+  },
+  "about": {
+    "label": "Chúng tôi là ai",
+    "title": "Kết nối Truyền thống <span class=\"block mt-4 text-gold italic\">với Công nghệ</span>",
+    "desc1": "TridgeNTC là thương hiệu công nghệ thương mại nông nghiệp mới được ra mắt bởi doanh nghiệp công nghệ thương mại nông nghiệp hàng đầu thế giới TridgeNTC, tập trung vào việc thúc đẩy sự phát triển bền vững của công nghệ nông nghiệp và hệ sinh thái nông nghiệp toàn cầu. Được đồng xây dựng với sự đầu tư từ nhiều tổ chức đầu tư hàng đầu (VGS Mỹ, SDOY Trung Quốc, CapBridge Singapore, KTB Hàn Quốc).",
+    "desc2": "Chúng tôi cam kết tái cấu trúc chuỗi công nghiệp nông nghiệp truyền thống thông qua các phương tiện công nghệ, xây dựng một nền tảng hệ sinh thái nông nghiệp mới mở, minh bạch và có sự tham gia thông qua hệ thống dữ liệu thông minh, mạng lưới vận hành toàn cầu và các dự án địa phương hóa.",
+    "desc3": "Công ty tại Việt Nam của chúng tôi lấy việc nghiên cứu và phát triển các thương hiệu cà phê cao cấp làm mục tiêu cốt lõi, sử dụng hệ thống dữ liệu thông minh tiên tiến của công ty để đưa từng tách cà phê do công ty nghiên cứu và sản xuất đến khắp nơi trên thế giới. Hiện tại, thương hiệu cà phê cao cấp TridgeNTC do công ty chủ đạo đã được xuất khẩu sang hơn 50 quốc gia trên toàn cầu.",
+    "readMore": "Đọc câu chuyện đầy đủ",
+    "location": "Tây Nguyên, Việt Nam",
+    "modal": {
+      "title": "Hồ sơ Công ty",
+      "intro": "TridgeNTC là thương hiệu công nghệ thương mại nông nghiệp mới được ra mắt bởi doanh nghiệp công nghệ thương mại nông nghiệp hàng đầu thế giới TridgeNTC, tập trung vào việc thúc đẩy sự phát triển bền vững của công nghệ nông nghiệp và hệ sinh thái nông nghiệp toàn cầu. Được đồng xây dựng với sự đầu tư từ nhiều tổ chức đầu tư hàng đầu (VGS Mỹ, SDOY Trung Quốc, CapBridge Singapore, KTB Hàn Quốc).\n\nChúng tôi cam kết tái cấu trúc chuỗi công nghiệp nông nghiệp truyền thống thông qua các phương tiện công nghệ, xây dựng một nền tảng hệ sinh thái nông nghiệp mới mở, minh bạch và có sự tham gia thông qua hệ thống dữ liệu thông minh, mạng lưới vận hành toàn cầu và các dự án địa phương hóa.\n\nCông ty tại Việt Nam của chúng tôi lấy việc nghiên cứu và phát triển các thương hiệu cà phê cao cấp làm mục tiêu cốt lõi, sử dụng hệ thống dữ liệu thông minh tiên tiến của công ty để đưa từng tách cà phê do công ty nghiên cứu và sản xuất đến khắp nơi trên thế giới. Hiện tại, thương hiệu cà phê cao cấp TridgeNTC do công ty chủ đạo đã được xuất khẩu sang hơn 50 quốc gia trên toàn cầu.",
+      "vision": {
+        "title": "Tầm nhìn của chúng tôi",
+        "content": "Xây dựng nền tảng hệ sinh thái công nghệ nông nghiệp hàng đầu thế giới, cho phép mọi người dễ dàng tham gia vào tương lai của nông nghiệp."
+      },
+      "positioning": {
+        "title": "Định vị cốt lõi",
+        "items": [
+          "Dẫn dắt bởi công nghệ: Hệ thống dữ liệu nông nghiệp hàng đầu và mô hình kiểm soát rủi ro AI.",
+          "Kết nối hệ sinh thái: Liên kết nông trại, nhà chế biến, thương nhân và người tiêu dùng.",
+          "Khái niệm bao trùm: Hạ thấp ngưỡng tham gia nông nghiệp."
+        ]
+      },
+      "focus": {
+        "title": "Lĩnh vực trọng tâm",
+        "items": [
+          "Trồng trọt và tối ưu hóa chuỗi cung ứng",
+          "Logistics chuỗi lạnh và hệ thống cung cấp trực tiếp",
+          "Thiết bị nông nghiệp thông minh và thu thập dữ liệu",
+          "Chuyển đổi số nông thôn và thực hành bền vững",
+          "Quảng bá toàn cầu và xây dựng thương hiệu nông sản cao cấp"
+        ]
+      },
+      "features": {
+        "title": "Đặc điểm của chúng tôi",
+        "items": [
+          "Mạng lưới toàn cầu: Phủ sóng 70+ quốc gia với 1,500+ đại lý thông tin.",
+          "Dự án thực tế: Cà phê Việt Nam, trái cây Indonesia, hạt châu Phi, v.v.",
+          "Tiến độ trực quan: Tiến độ dự án có thể truy xuất và kiểm tra.",
+          "Tuân thủ & Minh bạch: Đáp ứng tiêu chuẩn quốc tế với kiểm soát rủi ro độc lập."
+        ]
+      },
+      "why": {
+        "title": "Tại sao là TridgeNTC?",
+        "content": "Chúng tôi nhận ra rằng tương lai của nông nghiệp không chỉ là giao dịch, mà là sự phân phối lại nhận thức và cấu trúc. TridgeNTC ra đời để trở thành phần mở rộng khả năng dữ liệu và thực hiện của Tridge, một công cụ tăng tốc cho việc ươm tạo thương hiệu nguồn gốc, và là cầu nối biến cơ sở hạ tầng kỹ thuật số thành lĩnh vực tài chính công nghiệp."
+      }
+    }
+  },
+  "core": {
+    "title": "Năng lực cốt lõi",
+    "subtitle": "Ba trụ cột xác định lợi thế công nghệ của chúng tôi trong thị trường nông nghiệp toàn cầu.",
+    "caps": {
+      "price": {
+        "title": "Khám phá giá thông minh",
+        "desc": "Tích hợp sàn giao dịch thời gian thực tăng hiệu quả định giá cho nông dân lên 300% và đơn giá xuất khẩu lên 22%."
+      },
+      "processing": {
+        "title": "Trao quyền chế biến",
+        "desc": "Mô hình chế biến tinh gọn với trực quan hóa dây chuyền sản xuất tự động. Giảm chi phí chế biến cà phê từ $80/tấn xuống $45/tấn."
+      },
+      "traceability": {
+        "title": "Truy xuất nguồn gốc Blockchain",
+        "desc": "Theo dõi đầu cuối từ nông trại đến tách cà phê. Tự động tạo báo cáo dấu chân carbon tuân thủ quy định DRSV của EU."
+      }
+    }
+  },
+  "projects": {
+    "title": "Sản phẩm Cà phê",
+    "subtitle": "Được lấy trực tiếp từ vùng đất đỏ bazan của Tây Nguyên Việt Nam.",
+    "product": {
+      "name": "Robusta Đặc trưng",
+      "process": "Chế biến Mật ong",
+      "traceability": "Mã truy xuất",
+      "roast": "Hồ sơ rang",
+      "esg": "Tác động ESG",
+      "esgDesc": "Mua lô hàng này đóng góp $0.50/kg cho quỹ giáo dục địa phương.",
+      "items": {
+        "1": {
+          "name": "Civetta Luxe",
+          "process": "Honey Processed",
+          "roast": "Light Roast"
+        },
+        "2": {
+          "name": "Civetta Luxe (Deluxe Edition)",
+          "process": "Fully Washed",
+          "roast": "American Roast"
+        },
+        "3": {
+          "name": "Civetta Luxe (Pre-sale)",
+          "process": "Natural Process",
+          "roast": "Cinnamon Roast"
+        },
+        "4": {
+          "name": "FlowDrip 02",
+          "process": "Anaerobic Fermentation",
+          "roast": "Medium Roast"
+        },
+        "5": {
+          "name": "PrimeShot",
+          "process": "Wet Hulled",
+          "roast": "Medium Roast"
+        },
+        "6": {
+          "name": "FlowDrip 01",
+          "process": "Natural Process",
+          "roast": "Light Roast"
+        },
+        "7": {
+          "name": "Civetta (Classic Edition)",
+          "process": "Enzymatic",
+          "roast": "Dark Roast"
+        }
+      }
+    }
+  },
+  "ecosystem": {
+    "title": "Hệ sinh thái toàn cầu",
+    "subtitle": "Kết nối sản xuất, dữ liệu và thị trường xuyên biên giới.",
+    "desc": "Nền tảng trực tuyến TRIDGENTC là nền tảng chuỗi cung ứng nông nghiệp thông minh được phát triển qua sự hợp tác sâu rộng giữa công ty công nghệ nông nghiệp địa phương Việt Nam và Tridge. Nó xây dựng một hệ sinh thái khép kín hoàn chỉnh gồm 'Thương mại hóa Nông sản + Phân phối Thông minh + Tài chính Kỹ thuật số'.",
+    "nodes": {
+      "cities": "50+ Thành phố (CN/VN)",
+      "markets": "12 Sàn giao dịch",
+      "teams": "60+ Đội ngũ địa phương",
+      "supply": "Chuỗi cung ứng toàn cầu"
+    }
+  },
+  "partners": {
+    "title": "Chương trình Đối tác",
+    "subtitle": "Đối tác nền tảng không chỉ là nhà đầu tư, mà là những người đồng xây dựng chuyển đổi số nông nghiệp.",
+    "roles": {
+      "regional": {
+        "title": "Nút khu vực",
+        "desc": "Quản lý các trung tâm phân phối địa phương và tham gia cộng đồng.",
+        "profit": "Hoa hồng bán hàng khu vực"
+      },
+      "distributor": {
+        "title": "Nhà phân phối sản phẩm",
+        "desc": "Tiếp cận trực tiếp các sản phẩm cà phê cao cấp để bán lẻ hoặc bán buôn.",
+        "profit": "Biên lợi nhuận bán buôn"
+      },
+      "creator": {
+        "title": "Đồng sáng tạo thương hiệu",
+        "desc": "Tham gia DAO của chúng tôi để ảnh hưởng đến phát triển sản phẩm và định hướng thương hiệu.",
+        "profit": "Phần thưởng Cổ phần & Token"
+      }
+    },
+    "steps": {
+      "1": "Đăng ký",
+      "2": "Chọn sản phẩm",
+      "3": "Chia sẻ lợi nhuận",
+      "4": "Rút tiền"
+    },
+    "cta": "Đăng ký trở thành Đối tác",
+    "modal": {
+      "title": "Giá trị Chương trình Đối tác",
+      "intro": "Cơ chế đối tác của chúng tôi cho phép tất cả thành viên trở thành người quản lý kinh doanh bằng cách mua sản phẩm của công ty, giải quyết các điểm đau như khó khăn trong việc khớp cung cầu và hiệu quả định giá thấp.",
+      "target": {
+        "title": "Chúng tôi đang tìm kiếm các đối tác:",
+        "items": [
+          "Có nguồn lực địa phương (nông dân, kênh thu mua)",
+          "Có hiểu biết về kỹ thuật số hoặc nguồn lực mạng lưới bán hàng",
+          "Sẵn sàng phát triển và chia sẻ lợi nhuận cùng nền tảng"
+        ]
+      },
+      "benefits": {
+        "title": "Đối tác nhận được:",
+        "items": [
+          "Hỗ trợ dữ liệu nền tảng và quyền phân phối sản phẩm",
+          "Chia sẻ lợi nhuận dựa trên khối lượng đơn hàng thực tế và lợi nhuận giao dịch",
+          "Ưu tiên tham gia ươm tạo sản phẩm và dịch vụ mới"
+        ]
+      }
+    }
+  },
+  "sustainability": {
+    "title": "Bền vững & ESG",
+    "subtitle": "Cam kết với đất đai và những người canh tác trên đó.",
+    "china": {
+      "title": "Từ thiện Sdoy (Trung Quốc)",
+      "desc": "Cơ chế quyên góp dài hạn tại Hồ Nam, Quý Châu và Tứ Xuyên. Tập trung vào sức khỏe và dinh dưỡng cho cộng đồng nông thôn.",
+      "stat1": "Đã quyên góp",
+      "stat2": "Gia đình được giúp đỡ"
+    },
+    "vietnam": {
+      "title": "Hỗ trợ TridgeNTC (Việt Nam)",
+      "desc": "Quyên góp 5% lợi nhuận từ mỗi hộp cà phê bán ra để lọc nước và giáo dục. Hỗ trợ nông nghiệp trực tiếp để cải thiện năng suất và chất lượng cây trồng.",
+      "stat1": "Buổi đào tạo",
+      "stat2": "Đất tái sinh"
+    }
+  },
+  "group": {
+    "title": "Cấu trúc Tập đoàn",
+    "subtitle": "Sự hợp lực nền tảng kép kết nối công nghệ sức khỏe và nông nghiệp bền vững.",
+    "desc": "Sdoy (Trung Quốc) và TridgeNTC (Việt Nam) là các công ty con cốt lõi của cùng một tập đoàn công nghệ sức khỏe và tiêu dùng quốc tế, chịu trách nhiệm vận hành độc lập và thực hiện chiến lược tại Trung Quốc và Việt Nam tương ứng.",
+    "china": {
+      "title": "Sdoy (Trung Quốc)",
+      "subtitle": "Nền tảng Sức khỏe",
+      "desc": "Dẫn đầu về dinh dưỡng công nghệ, thông minh và chức năng. Sứ mệnh: 'Công nghệ Trao quyền cho Tương lai Khỏe mạnh'.",
+      "items": ["Dinh dưỡng Công nghệ", "Nhà máy GMP", "Trung tâm R&D"]
+    },
+    "vietnam": {
+      "title": "TridgeNTC (Việt Nam)",
+      "subtitle": "Nền tảng Nông nghiệp",
+      "desc": "Mô hình mới cho tài chính tiêu dùng nông nghiệp và lợi ích chung của nông dân. 'Lưu ký điểm + Cà phê cao cấp + Cơ chế giới thiệu'.",
+      "items": ["Cà phê cao cấp", "Lưu ký điểm", "Tài chính nông nghiệp"]
+    }
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "desc": "Cho dù bạn đang tìm nguồn cà phê cao cấp, tham gia mạng lưới đối tác của chúng tôi, hay tìm hiểu thêm về các sáng kiến ESG, chúng tôi luôn sẵn sàng kết nối.",
+    "vn": "Trụ sở Việt Nam",
+    "cn": "Văn phòng Trung Quốc",
+    "email": "Gửi email",
+    "form": {
+      "firstName": "Tên",
+      "lastName": "Họ",
+      "email": "Địa chỉ Email",
+      "message": "Tin nhắn",
+      "send": "Gửi tin nhắn"
+    }
+  },
+  "footer": {
+    "desc": "Tái định hình tương lai của nông nghiệp thông qua công nghệ, sự minh bạch và quan hệ đối tác bền vững.",
+    "company": "Công ty",
+    "ecosystem": "Hệ sinh thái",
+    "legal": "Pháp lý",
+    "rights": "© 2025 Tập đoàn TridgeNTC. Bảo lưu mọi quyền.",
+    "links": {
+      "privacy": "Chính sách Bảo mật",
+      "terms": "Điều khoản Dịch vụ",
+      "compliance": "Tuân thủ",
+      "security": "Bảo mật Dữ liệu",
+      "story": "Câu chuyện của chúng tôi",
+      "careers": "Tuyển dụng",
+      "news": "Tin tức & Truyền thông"
+    },
+    "content": {
+      "compliance": {
+        "title": "Tuyên bố Tuân thủ",
+        "body": "Chào mừng bạn đến với Trang web Thương hiệu Cà phê TridgeNTC. Tuyên bố tuân thủ này nhằm giải thích các nguyên tắc pháp lý được trang web này tuân thủ và quyền và nghĩa vụ của người dùng.\n\nTuân thủ Pháp luật\nTridgeNTC tuân thủ nghiêm ngặt các luật và quy định hiện hành, bao gồm nhưng không giới hạn ở bảo vệ người tiêu dùng, bảo vệ dữ liệu, thương mại điện tử và an ninh mạng.\n\nBảo vệ Sở hữu Trí tuệ\nTất cả nội dung trên trang web này thuộc về TridgeNTC hoặc bên cấp phép và được pháp luật bảo vệ.\n\nBảo vệ Người tiêu dùng\nTridgeNTC tôn trọng và bảo vệ quyền và lợi ích hợp pháp của người tiêu dùng và cam kết cung cấp thông tin và dịch vụ sản phẩm trung thực, chính xác và hợp pháp.\n\nSử dụng Công bằng và Hành vi\nNgười dùng phải tuân thủ luật pháp và quy định và không được tham gia vào bất kỳ hoạt động bất hợp pháp nào.\n\nGiới hạn Trách nhiệm\nThông tin được cung cấp chỉ mang tính tham khảo. TridgeNTC không chịu trách nhiệm về những tổn thất do bất khả kháng hoặc bên thứ ba gây ra."
+      },
+      "privacy": {
+        "title": "Chính sách Bảo mật",
+        "body": "Chính sách Bảo mật này giải thích cách TridgeNTC thu thập, sử dụng, lưu trữ và bảo vệ thông tin cá nhân của bạn. Bằng cách sử dụng trang web này, bạn đồng ý với chính sách này.\n\n1. Thu thập Thông tin\nChúng tôi có thể thu thập thông tin bạn cung cấp (tên, thông tin liên hệ) và thông tin được thu thập tự động (cookie, thông tin thiết bị).\n\n2. Sử dụng Thông tin\nChúng tôi sử dụng thông tin của bạn để giao sản phẩm, cải thiện dịch vụ, quản lý tài khoản và tuân thủ pháp luật.\n\n3. Cookies\nChúng tôi sử dụng cookie để cải thiện trải nghiệm của bạn. Bạn có thể tắt chúng trong trình duyệt của mình.\n\n4. Chia sẻ Thông tin\nChúng tôi không bán thông tin cá nhân của bạn. Chúng tôi có thể chia sẻ nó với các nhà cung cấp dịch vụ hoặc theo yêu cầu của pháp luật.\n\n5. Bảo mật Dữ liệu\nChúng tôi sử dụng các biện pháp bảo mật tiêu chuẩn ngành để bảo vệ thông tin của bạn.\n\n6. Quyền của Người dùng\nBạn có quyền truy cập, sửa hoặc xóa thông tin cá nhân của mình."
+      },
+      "terms": {
+        "title": "Điều khoản Dịch vụ",
+        "body": "Bằng cách sử dụng trang web này, bạn đồng ý với các điều khoản sau.\n\n1. Mô tả Dịch vụ\nTridgeNTC cung cấp thông tin sản phẩm cà phê và dịch vụ mua hàng trực tuyến.\n\n2. Nghĩa vụ của Người dùng\nNgười dùng phải cung cấp thông tin chính xác và tuân thủ pháp luật.\n\n3. Đơn hàng và Giao dịch\nĐặt hàng cho thấy ý định mua hàng. Chúng tôi có quyền hủy đơn hàng trong trường hợp có lỗi.\n\n4. Trả hàng và Hậu mãi\nChúng tôi cung cấp dịch vụ trả hàng theo quy định của pháp luật và chính sách.\n\n5. Trách nhiệm\nTridgeNTC không chịu trách nhiệm về những tổn thất do thiết bị người dùng hoặc vấn đề mạng gây ra."
+      },
+      "security": {
+        "title": "Tuyên bố Bảo mật Dữ liệu",
+        "body": "TridgeNTC rất coi trọng bảo mật dữ liệu người dùng.\n\n1. Mã hóa\nDữ liệu nhạy cảm được truyền qua SSL/TLS.\n\n2. Kiểm soát Truy cập\nTruy cập nội bộ bị hạn chế và được kiểm toán.\n\n3. Sao lưu\nSao lưu dữ liệu thường xuyên và cơ chế khôi phục thảm họa được áp dụng.\n\n4. Giám sát\nGiám sát thời gian thực các cuộc tấn công và lỗ hổng.\n\n5. Bên thứ ba\nCác nhà cung cấp bên thứ ba phải đáp ứng các tiêu chuẩn bảo mật."
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+import { motion } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
+import { useState } from 'react';
+import Modal from '../ui/Modal';
+
+const Footer = () => {
+  const { t } = useTranslation();
+  const [activeModal, setActiveModal] = useState<string | null>(null);
+
+  const links = [
+    { key: 'privacy', label: t('footer.links.privacy') },
+    { key: 'terms', label: t('footer.links.terms') },
+    { key: 'compliance', label: t('footer.links.compliance') },
+    { key: 'security', label: t('footer.links.security') },
+  ];
+
+  const companyLinks = [
+    { key: 'story', label: t('footer.links.story') },
+    { key: 'careers', label: t('footer.links.careers') },
+    { key: 'news', label: t('footer.links.news') },
+  ];
+
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  const getModalContent = (key: string) => {
+    // For legal links, we have specific content in translations
+    if (['privacy', 'terms', 'compliance', 'security'].includes(key)) {
+      return {
+        title: t(`footer.content.${key}.title`),
+        body: t(`footer.content.${key}.body`)
+      };
+    }
+    // For other links, we use placeholders or map to existing content
+    if (key === 'story') {
+      return {
+        title: t('about.modal.title'),
+        body: t('about.modal.intro') // Simplified for this example
+      };
+    }
+    return {
+      title: t(`footer.links.${key}`),
+      body: "Content coming soon..."
+    };
+  };
+
+  const modalContent = activeModal ? getModalContent(activeModal) : { title: '', body: '' };
+
+  return (
+    <footer className="bg-black text-white pt-20 pb-10 border-t border-white/10">
+      <div className="container mx-auto px-6 md:px-12 lg:px-20">
+        <div className="grid md:grid-cols-4 gap-12 mb-16">
+          
+          {/* Brand */}
+          <div className="col-span-1 md:col-span-1">
+            <h2 className="text-2xl font-serif font-bold text-gold mb-6">TridgeNTC</h2>
+            <p className="text-gray-500 leading-relaxed">
+              {t('footer.desc')}
+            </p>
+          </div>
+
+          {/* Company Links */}
+          <div>
+            <h3 className="text-lg font-bold mb-6">{t('footer.company')}</h3>
+            <ul className="space-y-4 text-gray-400">
+              {companyLinks.map((link) => (
+                <li key={link.key}>
+                  <button 
+                    onClick={() => setActiveModal(link.key)}
+                    className="hover:text-gold transition-colors"
+                  >
+                    {link.label}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Ecosystem Links */}
+          <div>
+            <h3 className="text-lg font-bold mb-6">{t('footer.ecosystem')}</h3>
+            <ul className="space-y-4 text-gray-400">
+              <li><button onClick={() => scrollToSection('core')} className="hover:text-gold transition-colors">{t('nav.core')}</button></li>
+              <li><button onClick={() => scrollToSection('projects')} className="hover:text-gold transition-colors">{t('nav.projects')}</button></li>
+              <li><button onClick={() => scrollToSection('partners')} className="hover:text-gold transition-colors">{t('nav.partners')}</button></li>
+              <li><button onClick={() => scrollToSection('sustainability')} className="hover:text-gold transition-colors">{t('nav.sustainability')}</button></li>
+            </ul>
+          </div>
+
+          {/* Legal Links */}
+          <div>
+            <h3 className="text-lg font-bold mb-6">{t('footer.legal')}</h3>
+            <ul className="space-y-4 text-gray-400">
+              {links.map((link) => (
+                <li key={link.key}>
+                  <button 
+                    onClick={() => setActiveModal(link.key)}
+                    className="hover:text-gold transition-colors"
+                  >
+                    {link.label}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <div className="pt-8 border-t border-white/10 text-center text-gray-600 text-sm">
+          <p>{t('footer.rights')}</p>
+        </div>
+      </div>
+
+      {/* Generic Modal for Legal/Company Content */}
+      <Modal
+        isOpen={!!activeModal}
+        onClose={() => setActiveModal(null)}
+        title={modalContent.title}
+      >
+        <div className="space-y-4 text-gray-300 whitespace-pre-line">
+          {modalContent.body}
+        </div>
+      </Modal>
+    </footer>
+  );
+};
+
+export default Footer;

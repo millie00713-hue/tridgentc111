@@ -1,0 +1,35 @@
+import { motion } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
+import { ecosystemData } from './ecosystem-data';
+
+const EcosystemCards = () => {
+  const { t } = useTranslation();
+
+  return (
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full lg:max-w-xl lg:ml-auto">
+      {ecosystemData.map((item, index) => {
+        const Icon = item.icon;
+        return (
+          <motion.div
+            key={item.id}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: index * 0.1 }}
+            whileHover={{ y: -5, transition: { duration: 0.2 } }}
+            className="bg-white/5 backdrop-blur-md border border-white/10 p-6 rounded-2xl flex flex-col items-center justify-center text-center gap-4 hover:border-gold/50 hover:bg-white/10 transition-all group shadow-lg cursor-pointer"
+          >
+            <div className="p-4 rounded-full bg-gold/10 text-gold group-hover:bg-gold group-hover:text-coffee-900 transition-colors duration-300">
+              <Icon size={32} strokeWidth={1.5} />
+            </div>
+            <span className="font-bold text-gray-200 group-hover:text-white transition-colors text-lg">
+              {t(item.i18nKey)}
+            </span>
+          </motion.div>
+        );
+      })}
+    </div>
+  );
+};
+
+export default EcosystemCards;

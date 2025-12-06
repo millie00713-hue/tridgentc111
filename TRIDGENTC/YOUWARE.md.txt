@@ -1,0 +1,39 @@
+# YOUWARE Project Guide
+
+## Project Overview
+This is a modern React application built with Vite, TypeScript, and Tailwind CSS. It features 3D graphics using Three.js (via React Three Fiber) and animations with Framer Motion.
+
+## Tech Stack
+- **Framework**: React 18 + TypeScript
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS + clsx
+- **3D Graphics**: Three.js, @react-three/fiber, @react-three/drei
+- **Animations**: Framer Motion, GSAP
+- **Icons**: Lucide React
+- **State Management**: Zustand (configured but currently unused)
+- **I18n**: i18next (configured)
+
+## Architecture
+- **Entry Point**: `src/main.tsx` mounts the app to `#root`.
+- **Main Component**: `src/App.tsx` sets up the layout (Navbar, Hero, Main content).
+- **Components**:
+  - `src/components/home/Hero.tsx`: Contains the 3D scene with Particles and FloatingBean.
+  - `src/components/ui/Navbar.tsx`: Responsive navigation bar with scroll effects.
+- **Assets**: Located in `src/assets/` and `public/`.
+
+## Development Commands
+- **Install Dependencies**: `npm install`
+- **Start Dev Server**: `npm run dev`
+- **Build for Production**: `npm run build`
+- **Preview Build**: `npm run preview`
+- **Lint**: `npx eslint .` (if configured)
+
+## Key Implementation Details
+- **3D Scene**: The Hero section uses a Canvas with `OrbitControls`. Particles are generated using `Float32Array` and rendered with `bufferGeometry`.
+- **Responsive Design**: Tailwind CSS is used for responsive layouts.
+- **Asset Handling**: Static assets should be placed in `public/` or imported in `src/`.
+
+## Recent Fixes
+- Fixed `bufferAttribute` usage in `Hero.tsx` to correctly initialize `THREE.BufferAttribute` using `args` prop instead of direct props, preventing runtime errors in Three.js.
+- Disabled `youwareVitePlugin` in `vite.config.ts` to resolve runtime error `Cannot read properties of undefined (reading 'yw')` caused by missing platform configuration in the preview environment.
+- Updated Navbar branding text from "TridgeNTC" to "TRIDGENTC" to match new brand guidelines.

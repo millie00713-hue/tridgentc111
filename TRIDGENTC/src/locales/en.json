@@ -1,0 +1,280 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "core": "Core Capabilities",
+    "ecosystem": "Ecosystem",
+    "projects": "Coffee Products",
+    "partners": "Partners",
+    "sustainability": "Sustainability",
+    "group": "Group",
+    "contact": "Contact",
+    "becomePartner": "Become a Partner"
+  },
+  "hero": {
+    "subtitle": "TridgeNTC Global Ecosystem",
+    "title": "Reshaping Agriculture <br class=\"hidden md:block\" /> <span class=\"text-transparent bg-clip-text bg-gradient-to-r from-gold to-gold-light\">Connecting Worlds</span>",
+    "desc": "From the highlands of Vietnam to global markets. We use technology to redefine the future of coffee and sustainable agriculture.",
+    "explore": "Explore Ecosystem",
+    "stats": {
+      "countries": "Countries",
+      "agents": "Intelligence Agents",
+      "partners": "Network Partners"
+    }
+  },
+  "about": {
+    "label": "Who We Are",
+    "title": "Bridging Tradition <span class=\"block mt-4 text-gold italic\">with Technology</span>",
+    "desc1": "TridgeNTC is a new agricultural trade technology brand launched by the world-leading agricultural trade technology enterprise TridgeNTC, focusing on promoting the sustainable development of agricultural technology and the global agricultural ecosystem. It is jointly built with investments from several top investment institutions (US VGS, China SDOY, Singapore CapBridge, Korea KTB).",
+    "desc2": "We are committed to reconstructing the traditional agricultural industry chain through technological means, building an open, transparent, and participatory new agricultural ecosystem platform through intelligent data systems, global operation networks, and localized projects.",
+    "desc3": "Our Vietnam company takes the research and development of high-end coffee brands as its core goal, using the company's advanced intelligent data system to make every cup of coffee developed and produced by the company available worldwide. Currently, the TridgeNTC high-end coffee brand led by the company has been exported to more than 50 countries around the world.",
+    "readMore": "Read Full Story",
+    "location": "Central Highlands, Vietnam",
+    "modal": {
+      "title": "Company Profile",
+      "intro": "TridgeNTC is a new agricultural trade technology brand launched by the world-leading agricultural trade technology enterprise TridgeNTC, focusing on promoting the sustainable development of agricultural technology and the global agricultural ecosystem. It is jointly built with investments from several top investment institutions (US VGS, China SDOY, Singapore CapBridge, Korea KTB).\n\nWe are committed to reconstructing the traditional agricultural industry chain through technological means, building an open, transparent, and participatory new agricultural ecosystem platform through intelligent data systems, global operation networks, and localized projects.\n\nOur Vietnam company takes the research and development of high-end coffee brands as its core goal, using the company's advanced intelligent data system to make every cup of coffee developed and produced by the company available worldwide. Currently, the TridgeNTC high-end coffee brand led by the company has been exported to more than 50 countries around the world.",
+      "vision": {
+        "title": "Our Vision",
+        "content": "To build a world-leading agricultural technology ecosystem platform, allowing everyone to easily participate in the future of agriculture."
+      },
+      "positioning": {
+        "title": "Core Positioning",
+        "items": [
+          "Technology Driven: Leading agricultural data systems and AI risk control models.",
+          "Ecosystem Connection: Linking farms, processors, traders, and consumers.",
+          "Inclusive Concept: Lowering the threshold for agricultural participation."
+        ]
+      },
+      "focus": {
+        "title": "Our Focus Areas",
+        "items": [
+          "Crop planting and supply chain optimization",
+          "Cold chain logistics and direct supply systems",
+          "Smart agricultural equipment and data collection",
+          "Rural digital transformation and sustainable practices",
+          "Global promotion and branding of premium agricultural products"
+        ]
+      },
+      "features": {
+        "title": "Our Features",
+        "items": [
+          "Global Network: Covering 70+ countries with 1,500+ intelligence agents.",
+          "Real Projects: Vietnam coffee, Indonesian fruits, African nuts, etc.",
+          "Visualized Progress: Traceable project progress visible to users.",
+          "Compliance & Transparency: Meeting international standards with independent risk control."
+        ]
+      },
+      "why": {
+        "title": "Why TridgeNTC?",
+        "content": "We realized that the future of agriculture is not just about trading, but about the redistribution of cognition and structure. TridgeNTC was born to be the extension of Tridge's data and fulfillment capabilities, an accelerator for origin brand incubation, and a bridge transforming digital infrastructure into an industrial financial field."
+      }
+    }
+  },
+  "core": {
+    "title": "Core Capabilities",
+    "subtitle": "Three pillars defining our technological advantage in the global agricultural market.",
+    "caps": {
+      "price": {
+        "title": "Smart Price Discovery",
+        "desc": "Real-time exchange integration increasing farmer pricing efficiency by 300% and export unit price by 22%."
+      },
+      "processing": {
+        "title": "Processing Empowerment",
+        "desc": "Asset-light processing model with automated production line visualization. Reducing coffee processing costs from $80/ton to $45/ton."
+      },
+      "traceability": {
+        "title": "Blockchain Traceability",
+        "desc": "End-to-end tracking from farm to cup. Auto-generating carbon footprint reports complying with EU DRSV regulations."
+      }
+    }
+  },
+  "projects": {
+    "title": "Coffee Products",
+    "subtitle": "Sourced directly from the volcanic soils of Vietnam's Central Highlands.",
+    "product": {
+      "name": "Signature Robusta",
+      "process": "Honey Processed",
+      "traceability": "Traceability ID",
+      "roast": "Roast Profile",
+      "esg": "ESG Impact",
+      "esgDesc": "Purchasing this lot contributes $0.50/kg to local education funds.",
+      "items": {
+        "1": {
+          "name": "Civetta Luxe",
+          "process": "Honey Processed",
+          "roast": "Light Roast"
+        },
+        "2": {
+          "name": "Civetta Luxe (Deluxe Edition)",
+          "process": "Fully Washed",
+          "roast": "American Roast"
+        },
+        "3": {
+          "name": "Civetta Luxe (Pre-sale)",
+          "process": "Natural Process",
+          "roast": "Cinnamon Roast"
+        },
+        "4": {
+          "name": "FlowDrip 02",
+          "process": "Anaerobic Fermentation",
+          "roast": "Medium Roast"
+        },
+        "5": {
+          "name": "PrimeShot",
+          "process": "Wet Hulled",
+          "roast": "Medium Roast"
+        },
+        "6": {
+          "name": "FlowDrip 01",
+          "process": "Natural Process",
+          "roast": "Light Roast"
+        },
+        "7": {
+          "name": "Civetta (Classic Edition)",
+          "process": "Enzymatic",
+          "roast": "Dark Roast"
+        }
+      }
+    }
+  },
+  "ecosystem": {
+    "title": "Global Ecosystem",
+    "subtitle": "Connecting production, data, and markets across borders.",
+    "desc": "The TRIDGENTC online platform is a smart agricultural supply chain platform developed in deep cooperation between a local Vietnamese ag-tech company and Tridge. It builds a complete closed-loop ecosystem of 'Agricultural Product Commercialization + Smart Distribution + Digital Finance'.",
+    "nodes": {
+      "cities": "50+ Cities (CN/VN)",
+      "markets": "12 Market Exchanges",
+      "teams": "60+ Local Teams",
+      "supply": "Global Supply Chain"
+    }
+  },
+  "partners": {
+    "title": "Partner Program",
+    "subtitle": "Platform partners are not just investors, but co-builders of agricultural digital transformation.",
+    "roles": {
+      "regional": {
+        "title": "Regional Node",
+        "desc": "Manage local distribution hubs and community engagement.",
+        "profit": "Regional Sales Commission"
+      },
+      "distributor": {
+        "title": "Product Distributor",
+        "desc": "Direct access to premium coffee products for retail or wholesale.",
+        "profit": "Wholesale Margins"
+      },
+      "creator": {
+        "title": "Brand Co-creator",
+        "desc": "Join our DAO to influence product development and brand direction.",
+        "profit": "Equity & Token Rewards"
+      }
+    },
+    "steps": {
+      "1": "Register",
+      "2": "Select",
+      "3": "Profit Share",
+      "4": "Withdraw"
+    },
+    "cta": "Apply to Become a Partner",
+    "modal": {
+      "title": "Partner Program Value",
+      "intro": "Our partner mechanism allows all members to become business managers by purchasing company products, solving pain points like difficult supply-demand matching and low pricing efficiency.",
+      "target": {
+        "title": "We are looking for partners who:",
+        "items": [
+          "Have local resources (farmers, procurement channels)",
+          "Have digital understanding or sales network resources",
+          "Are willing to grow and share profits with the platform"
+        ]
+      },
+      "benefits": {
+        "title": "Partners receive:",
+        "items": [
+          "Platform data support and product distribution rights",
+          "Profit sharing based on real order volume and transaction profits",
+          "Priority participation in new product and service incubation"
+        ]
+      }
+    }
+  },
+  "sustainability": {
+    "title": "Sustainability & ESG",
+    "subtitle": "Commitment to the land and the people who cultivate it.",
+    "china": {
+      "title": "Sdoy Charity (China)",
+      "desc": "Long-term donation mechanisms in Hunan, Guizhou, and Sichuan. Focusing on health and nutrition for rural communities.",
+      "stat1": "Donated",
+      "stat2": "Families Helped"
+    },
+    "vietnam": {
+      "title": "TridgeNTC Aid (Vietnam)",
+      "desc": "Donating 5% of profits from every box of coffee sold for water purification and education. Direct agricultural support to improve crop yield and quality.",
+      "stat1": "Training Sessions",
+      "stat2": "Regenerated Land"
+    }
+  },
+  "group": {
+    "title": "Group Structure",
+    "subtitle": "A dual-platform synergy connecting health technology and sustainable agriculture.",
+    "desc": "Sdoy (China) and TridgeNTC (Vietnam) are core subsidiaries of the same international health and consumer technology group, responsible for independent operations and strategic implementation in China and Vietnam respectively.",
+    "china": {
+      "title": "Sdoy (China)",
+      "subtitle": "Health Platform",
+      "desc": "Leader in technological, intelligent, and functional nutrition. Mission: 'Technology Empowering a Healthy Future'.",
+      "items": ["Tech Nutrition", "GMP Factories", "R&D Center"]
+    },
+    "vietnam": {
+      "title": "TridgeNTC (Vietnam)",
+      "subtitle": "Agri Platform",
+      "desc": "New paradigm for agricultural consumer finance and farmer mutual benefit. 'Points Custody + Premium Coffee + Referral Mechanism'.",
+      "items": ["Premium Coffee", "Points Custody", "Agri-Finance"]
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "desc": "Whether you're looking to source premium coffee, join our partner network, or learn more about our ESG initiatives, we're here to connect.",
+    "vn": "Vietnam Headquarters",
+    "cn": "China Office",
+    "email": "Email Us",
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email Address",
+      "message": "Message",
+      "send": "Send Message"
+    }
+  },
+  "footer": {
+    "desc": "Reshaping the future of agriculture through technology, transparency, and sustainable partnerships.",
+    "company": "Company",
+    "ecosystem": "Ecosystem",
+    "legal": "Legal",
+    "rights": "© 2025 TridgeNTC Group. All rights reserved.",
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "compliance": "Compliance",
+      "security": "Data Security",
+      "story": "Our Story",
+      "careers": "Careers",
+      "news": "News & Media"
+    },
+    "content": {
+      "compliance": {
+        "title": "Compliance Statement",
+        "body": "Welcome to the TridgeNTC Coffee Brand Website. This Compliance Statement aims to explain the legal principles followed by this website and the rights and obligations of users.\n\nLegal Compliance\nTridgeNTC strictly abides by applicable laws and regulations, including but not limited to consumer protection, data protection, e-commerce, and cybersecurity laws.\n\nIntellectual Property Protection\nAll content on this website belongs to TridgeNTC or its licensors and is protected by law. Unauthorized use is prohibited.\n\nConsumer Protection\nTridgeNTC respects and protects the legitimate rights and interests of consumers and promises to provide truthful, accurate, and legal product information and services.\n\nFair Use and Conduct\nUsers must comply with laws and regulations and must not engage in any illegal activities.\n\nLimitation of Liability\nInformation provided is for reference only. TridgeNTC is not liable for losses caused by force majeure or third parties."
+      },
+      "privacy": {
+        "title": "Privacy Policy",
+        "body": "This Privacy Policy explains how TridgeNTC collects, uses, stores, and protects your personal information. By using this website, you agree to this policy.\n\n1. Information Collection\nWe may collect information you provide (name, contact info) and automatically collected info (cookies, device info).\n\n2. Use of Information\nWe use your info for product delivery, service improvement, account management, and legal compliance.\n\n3. Cookies\nWe use cookies to improve your experience. You can disable them in your browser.\n\n4. Information Sharing\nWe do not sell your personal info. We may share it with service providers or as required by law.\n\n5. Data Security\nWe use industry-standard security measures to protect your information.\n\n6. User Rights\nYou have the right to access, correct, or delete your personal information."
+      },
+      "terms": {
+        "title": "Terms of Service",
+        "body": "By using this website, you agree to the following terms.\n\n1. Service Description\nTridgeNTC provides coffee product information and online purchasing services.\n\n2. User Obligations\nUsers must provide accurate information and comply with laws.\n\n3. Orders and Transactions\nPlacing an order indicates an intent to purchase. We reserve the right to cancel orders in case of errors.\n\n4. Returns and After-sales\nWe provide return services in accordance with laws and policies.\n\n5. Liability\nTridgeNTC is not liable for losses caused by user equipment or network issues."
+      },
+      "security": {
+        "title": "Data Security Statement",
+        "body": "TridgeNTC attaches great importance to user data security.\n\n1. Encryption\nSensitive data is transmitted via SSL/TLS.\n\n2. Access Control\nInternal access is restricted and audited.\n\n3. Backup\nRegular data backups and disaster recovery mechanisms are in place.\n\n4. Monitoring\nReal-time monitoring for attacks and vulnerabilities.\n\n5. Third Parties\nThird-party providers must meet security standards."
+      }
+    }
+  }
+}

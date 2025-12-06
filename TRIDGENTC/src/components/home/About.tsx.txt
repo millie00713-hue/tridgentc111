@@ -1,0 +1,144 @@
+import { motion } from 'framer-motion';
+import { ArrowRight, MapPin } from 'lucide-react';
+import aboutImage from '../../assets/gallery/coffee-product-4.jpg'; // Using one of the uploaded images
+import { useTranslation } from 'react-i18next';
+import { useState } from 'react';
+import Modal from '../ui/Modal';
+
+const About = () => {
+  const { t } = useTranslation();
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+  return (
+    <section id="about" className="py-24 bg-coffee-900 relative overflow-hidden">
+      {/* Background Pattern */}
+      <div className="absolute inset-0 opacity-5 pointer-events-none">
+        <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+      </div>
+
+      <div className="container mx-auto px-6 md:px-12 lg:px-20 relative z-10">
+        <div className="flex flex-col lg:flex-row items-center gap-16">
+          
+          {/* Left: Text Content */}
+          <motion.div 
+            initial={{ opacity: 0, x: -50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="lg:w-1/2"
+          >
+            <span className="text-gold font-bold tracking-widest uppercase text-sm mb-2 block">{t('about.label')}</span>
+            <h2 
+              className="text-4xl md:text-5xl font-serif font-bold text-cream mb-8 leading-tight"
+              dangerouslySetInnerHTML={{ __html: t('about.title') }}
+            />
+            
+            <div className="space-y-6 text-gray-300 text-lg leading-relaxed">
+              <p>{t('about.desc1')}</p>
+              <p>{t('about.desc2')}</p>
+              <p>{t('about.desc3')}</p>
+            </div>
+
+            <div className="mt-10 flex flex-wrap gap-6">
+              <button 
+                onClick={() => setIsModalOpen(true)}
+                className="group flex items-center gap-2 text-gold font-bold hover:text-white transition-colors"
+              >
+                {t('about.readMore')}
+                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </button>
+              
+              <div className="flex items-center gap-2 text-gray-400">
+                <MapPin className="w-5 h-5 text-gold" />
+                <span>{t('about.location')}</span>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* Right: Image/Video Placeholder */}
+          <motion.div 
+            initial={{ opacity: 0, x: 50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="lg:w-1/2 w-full"
+          >
+            <div className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl group">
+              <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors duration-500 z-10"></div>
+              <img 
+                src={aboutImage} 
+                alt="Vietnam Highlands" 
+                className="w-full h-[500px] object-cover transform group-hover:scale-105 transition-transform duration-700"
+              />
+              
+              {/* Floating Badge */}
+              <div className="absolute bottom-8 left-8 z-20 bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-xl">
+                <p className="text-gold font-bold text-2xl">1,500+</p>
+                <p className="text-white text-sm">Farmers Connected</p>
+              </div>
+            </div>
+          </motion.div>
+
+        </div>
+      </div>
+
+      {/* Detailed Modal */}
+      <Modal
+        isOpen={isModalOpen}
+        onClose={() => setIsModalOpen(false)}
+        title={t('about.modal.title')}
+      >
+        <div className="space-y-8">
+          <p className="text-lg text-cream">{t('about.modal.intro')}</p>
+          
+          <div className="bg-white/5 p-6 rounded-2xl border border-white/10">
+            <h3 className="text-xl font-bold text-gold mb-3">{t('about.modal.vision.title')}</h3>
+            <p>{t('about.modal.vision.content')}</p>
+          </div>
+
+          <div>
+            <h3 className="text-xl font-bold text-white mb-4">{t('about.modal.positioning.title')}</h3>
+            <ul className="space-y-2">
+              {(t('about.modal.positioning.items', { returnObjects: true }) as string[]).map((item, index) => (
+                <li key={index} className="flex items-start gap-3">
+                  <span className="text-gold mt-1">•</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <div>
+              <h3 className="text-xl font-bold text-white mb-4">{t('about.modal.focus.title')}</h3>
+              <ul className="space-y-2">
+                {(t('about.modal.focus.items', { returnObjects: true }) as string[]).map((item, index) => (
+                  <li key={index} className="flex items-start gap-3">
+                    <span className="text-gold mt-1">✓</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-white mb-4">{t('about.modal.features.title')}</h3>
+              <ul className="space-y-2">
+                {(t('about.modal.features.items', { returnObjects: true }) as string[]).map((item, index) => (
+                  <li key={index} className="flex items-start gap-3">
+                    <span className="text-gold mt-1">★</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <div className="bg-gold/10 p-6 rounded-2xl border border-gold/20">
+            <h3 className="text-xl font-bold text-gold mb-3">{t('about.modal.why.title')}</h3>
+            <p className="italic">{t('about.modal.why.content')}</p>
+          </div>
+        </div>
+      </Modal>
+    </section>
+  );
+};
+
+export default About;
